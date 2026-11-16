@@ -1,0 +1,2 @@
+export const MODEL_IDS = ["keeper","lantern","entrance","HY10_01","HY10_02","HY10_03","HY10_04","HY10_05","HY10_06","HY10_07","HY10_08","HY10_09","HY10_10","HY10_11","HY10_12","HY10_13","HY10_14","HY_C01","HY_C02","HY_C03","HY_C04","HY_I01","HY_I02","HY_I03","HY_I04","HY_I05","HY_I06","HY_I07"];
+export const MAP_IMAGES = {"island":"assets/images/map-island.png","cave":"assets/images/map-cave.png"};

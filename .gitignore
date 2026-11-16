@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.DS_Store
+
+# 旧版单体 HTML（40MB，仅本地保留存档，已拆分为 Vite 工程）
+海眼.html
